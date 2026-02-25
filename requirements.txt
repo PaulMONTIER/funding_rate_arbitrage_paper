@@ -1,0 +1,11 @@
+# Funding Rate Arbitrage Research — Python Dependencies
+# Install: pip install -r requirements.txt
+
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.16.2
+hmmlearn==0.3.3
+statsmodels==0.14.5
+matplotlib==3.10.6
+seaborn==0.13.2
+requests==2.32.5
